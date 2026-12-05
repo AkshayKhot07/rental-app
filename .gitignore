@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+**/dist/
+.next/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Client environment files
+client/.env.local
+client/.env.development
+client/.env.production
+
+# Server environment files
+server/.env
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+server/.agents/
+server/.claude/
+server/.windsurf/
